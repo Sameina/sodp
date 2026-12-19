@@ -1,0 +1,12 @@
+[
+  {
+    "part": "server",
+    "version": "1.0",
+    "sodp": []
+  },
+  {
+    "part": "gui",
+    "version": "1.0",
+    "sodp": []
+  }
+]

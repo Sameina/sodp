@@ -1,0 +1,39 @@
+name: Feature request
+description: A concrete, actionable change you would like to see
+labels: ["idea", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For open-ended ideas or questions, please use
+        [Discussions](https://github.com/Sameina/sodp/discussions) first.
+        Use this form when the request is concrete.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do and what is in your way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Server / API
+        - Admin GUI
+        - Docker image
+        - Documentation
+        - Other
+    validations:
+      required: true

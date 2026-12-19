@@ -1,0 +1,13 @@
+SODP License Overview
+
+SODP is not open source. The server and the admin GUI each have their own
+license. Which license version applies to which SODP version, with a link to
+each text, is listed in licenses/README.md.
+
+Every release also carries the texts that apply to it.
+
+In short, the Community Edition is free for private use and for development and
+testing, also in companies. It may not be used on production systems or with
+live data. This summary is not a license. Only the license texts count.
+
+The licenses of bundled third-party software are attached to every release.

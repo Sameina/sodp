@@ -2,11 +2,15 @@
   {
     "part": "server",
     "version": "1.0",
-    "sodp": []
+    "sodp": [
+      "0.1.0"
+    ]
   },
   {
     "part": "gui",
     "version": "1.0",
-    "sodp": []
+    "sodp": [
+      "0.1.0"
+    ]
   }
 ]

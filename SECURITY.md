@@ -51,5 +51,4 @@ the advisory earlier and tell you.
 
 ## Supported versions
 
-Only the latest released version receives security fixes. SODP has not had a
-public release yet.
+Only the latest released version receives security fixes.
